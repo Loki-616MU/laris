@@ -3,11 +3,11 @@
 <link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png>
 <style>body{margin:0;height:100vh;display:grid;place-items:center;background:#02070b;color:#cdfaff;font:15px ui-monospace,monospace;text-align:center}
 a,button{display:block;margin:14px auto;padding:12px 22px;border:1px solid #00f0ff;background:#00f0ff22;color:#00f0ff;font:inherit;letter-spacing:.2em;text-decoration:none;cursor:pointer}</style>
-<div><h1 style="color:#00f0ff;letter-spacing:.3em">LARIS</h1><a href="https://annotated-asylum-epic-walking.trycloudflare.com">OPEN DASHBOARD</a>
+<div><h1 style="color:#00f0ff;letter-spacing:.3em">LARIS</h1><a href="https://example-property-life-rent.trycloudflare.com">OPEN DASHBOARD</a>
 <button id=inst hidden>INSTALL APP</button><p id=hint style="color:#5d8c95;font-size:12px">Opening in <span id=n>5</span> s… (Chrome menu → Install app adds it to your home screen)</p></div>
 <script>
 // Installed app: go straight in. In a browser tab: wait a moment so the install button can be used.
-const go = () => location.replace("https://annotated-asylum-epic-walking.trycloudflare.com");
+const go = () => location.replace("https://example-property-life-rent.trycloudflare.com");
 if (matchMedia("(display-mode: standalone)").matches) go();
 let n = 5, t = setInterval(() => { document.getElementById("n").textContent = --n; if (n <= 0) { clearInterval(t); go(); } }, 1000);
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); clearInterval(t); document.getElementById("hint").textContent = "";
